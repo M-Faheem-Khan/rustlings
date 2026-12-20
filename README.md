@@ -4,9 +4,9 @@ My progress through [Rustlings](https://github.com/rust-lang/rustlings) exercise
 
 ## Progress
 
-`███████████████████░` **89/94** exercises completed (95%)
+`████████████████████` **94/94** exercises completed (100%)
 
-Currently working on: `using_as`
+Currently working on: `as_ref_mut`
 
 | Topic | Done | Status |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Currently working on: `using_as`
 | Threads | 3/3 | ✅ |
 | Macros | 4/4 | ✅ |
 | Clippy | 3/3 | ✅ |
-| Conversions | 0/5 | ⬜ |
+| Conversions | 5/5 | ✅ |
 | Quizzes | 3/3 | ✅ |
 
 ## Exercises
@@ -195,11 +195,11 @@ Currently working on: `using_as`
 
 ### Conversions
 
-- [ ] [`as_ref_mut`](exercises/23_conversions/as_ref_mut.rs)
-- [ ] [`from_into`](exercises/23_conversions/from_into.rs)
-- [ ] [`from_str`](exercises/23_conversions/from_str.rs)
-- [ ] [`try_from_into`](exercises/23_conversions/try_from_into.rs)
-- [ ] [`using_as`](exercises/23_conversions/using_as.rs) ← current
+- [x] [`as_ref_mut`](exercises/23_conversions/as_ref_mut.rs) ← current
+- [x] [`from_into`](exercises/23_conversions/from_into.rs)
+- [x] [`from_str`](exercises/23_conversions/from_str.rs)
+- [x] [`try_from_into`](exercises/23_conversions/try_from_into.rs)
+- [x] [`using_as`](exercises/23_conversions/using_as.rs)
 
 ### Quizzes
 
