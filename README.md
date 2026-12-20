@@ -4,9 +4,9 @@ My progress through [Rustlings](https://github.com/rust-lang/rustlings) exercise
 
 ## Progress
 
-`████████████████░░░░` **75/94** exercises completed (80%)
+`██████████████████░░` **86/94** exercises completed (91%)
 
-Currently working on: `box1`
+Currently working on: `clippy1`
 
 | Topic | Done | Status |
 | --- | --- | --- |
@@ -29,9 +29,9 @@ Currently working on: `box1`
 | Lifetimes | 3/3 | ✅ |
 | Tests | 3/3 | ✅ |
 | Iterators | 5/5 | ✅ |
-| Smart Pointers | 0/4 | ⬜ |
-| Threads | 0/3 | ⬜ |
-| Macros | 0/4 | ⬜ |
+| Smart Pointers | 4/4 | ✅ |
+| Threads | 3/3 | ✅ |
+| Macros | 4/4 | ✅ |
 | Clippy | 0/3 | ⬜ |
 | Conversions | 0/5 | ⬜ |
 | Quizzes | 3/3 | ✅ |
@@ -169,27 +169,27 @@ Currently working on: `box1`
 
 ### Smart Pointers
 
-- [ ] [`arc1`](exercises/19_smart_pointers/arc1.rs)
-- [ ] [`box1`](exercises/19_smart_pointers/box1.rs) ← current
-- [ ] [`cow1`](exercises/19_smart_pointers/cow1.rs)
-- [ ] [`rc1`](exercises/19_smart_pointers/rc1.rs)
+- [x] [`arc1`](exercises/19_smart_pointers/arc1.rs)
+- [x] [`box1`](exercises/19_smart_pointers/box1.rs)
+- [x] [`cow1`](exercises/19_smart_pointers/cow1.rs)
+- [x] [`rc1`](exercises/19_smart_pointers/rc1.rs)
 
 ### Threads
 
-- [ ] [`threads1`](exercises/20_threads/threads1.rs)
-- [ ] [`threads2`](exercises/20_threads/threads2.rs)
-- [ ] [`threads3`](exercises/20_threads/threads3.rs)
+- [x] [`threads1`](exercises/20_threads/threads1.rs)
+- [x] [`threads2`](exercises/20_threads/threads2.rs)
+- [x] [`threads3`](exercises/20_threads/threads3.rs)
 
 ### Macros
 
-- [ ] [`macros1`](exercises/21_macros/macros1.rs)
-- [ ] [`macros2`](exercises/21_macros/macros2.rs)
-- [ ] [`macros3`](exercises/21_macros/macros3.rs)
-- [ ] [`macros4`](exercises/21_macros/macros4.rs)
+- [x] [`macros1`](exercises/21_macros/macros1.rs)
+- [x] [`macros2`](exercises/21_macros/macros2.rs)
+- [x] [`macros3`](exercises/21_macros/macros3.rs)
+- [x] [`macros4`](exercises/21_macros/macros4.rs)
 
 ### Clippy
 
-- [ ] [`clippy1`](exercises/22_clippy/clippy1.rs)
+- [ ] [`clippy1`](exercises/22_clippy/clippy1.rs) ← current
 - [ ] [`clippy2`](exercises/22_clippy/clippy2.rs)
 - [ ] [`clippy3`](exercises/22_clippy/clippy3.rs)
 
