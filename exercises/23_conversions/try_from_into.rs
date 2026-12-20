@@ -28,14 +28,69 @@ enum IntoColorError {
 impl TryFrom<(i16, i16, i16)> for Color {
     type Error = IntoColorError;
 
-    fn try_from(tuple: (i16, i16, i16)) -> Result<Self, Self::Error> {}
+    fn try_from(tuple: (i16, i16, i16)) -> Result<Self, Self::Error> {
+        let min: i16 = 0;
+        let max: i16 = 255;
+        let mut cv: Vec<u8> = Vec::new();
+
+        let arr = <[i16; 3]>::from(tuple);
+        if arr.len() != 3 {
+            return Err(IntoColorError::BadLen);
+        }
+
+        for v in arr {
+            if !(v >= min && v <= max) {
+                return Err(IntoColorError::IntConversion);
+            }
+
+            match u8::try_from(v) {
+                Ok(l) => cv.push(l),
+                Err(_) => return Err(IntoColorError::IntConversion),
+            }
+        }
+
+        let color = Color {
+            red: cv[0],
+            green: cv[1],
+            blue: cv[2],
+        };
+
+        Ok(color)
+    }
 }
 
 // TODO: Array implementation.
 impl TryFrom<[i16; 3]> for Color {
     type Error = IntoColorError;
 
-    fn try_from(arr: [i16; 3]) -> Result<Self, Self::Error> {}
+    fn try_from(arr: [i16; 3]) -> Result<Self, Self::Error> {
+        let min: i16 = 0;
+        let max: i16 = 255;
+        let mut cv: Vec<u8> = Vec::new();
+
+        if arr.len() != 3 {
+            return Err(IntoColorError::BadLen);
+        }
+
+        for &v in arr.iter() {
+            if !(v >= min && v <= max) {
+                return Err(IntoColorError::IntConversion);
+            }
+
+            match u8::try_from(v) {
+                Ok(l) => cv.push(l),
+                Err(_) => return Err(IntoColorError::IntConversion),
+            }
+        }
+
+        let color = Color {
+            red: cv[0],
+            green: cv[1],
+            blue: cv[2],
+        };
+
+        Ok(color)
+    }
 }
 
 // TODO: Slice implementation.
@@ -43,7 +98,34 @@ impl TryFrom<[i16; 3]> for Color {
 impl TryFrom<&[i16]> for Color {
     type Error = IntoColorError;
 
-    fn try_from(slice: &[i16]) -> Result<Self, Self::Error> {}
+    fn try_from(slice: &[i16]) -> Result<Self, Self::Error> {
+        let min: i16 = 0;
+        let max: i16 = 255;
+        let mut cv: Vec<u8> = Vec::new();
+
+        if slice.len() != 3 {
+            return Err(IntoColorError::BadLen);
+        }
+
+        for &v in slice.iter() {
+            if !(v >= min && v <= max) {
+                return Err(IntoColorError::IntConversion);
+            }
+
+            match u8::try_from(v) {
+                Ok(l) => cv.push(l),
+                Err(_) => return Err(IntoColorError::IntConversion),
+            }
+        }
+
+        let color = Color {
+            red: cv[0],
+            green: cv[1],
+            blue: cv[2],
+        };
+
+        Ok(color)
+    }
 }
 
 fn main() {
