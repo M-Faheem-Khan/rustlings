@@ -4,9 +4,9 @@ My progress through [Rustlings](https://github.com/rust-lang/rustlings) exercise
 
 ## Progress
 
-`██████████████████░░` **86/94** exercises completed (91%)
+`███████████████████░` **89/94** exercises completed (95%)
 
-Currently working on: `clippy1`
+Currently working on: `using_as`
 
 | Topic | Done | Status |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Currently working on: `clippy1`
 | Smart Pointers | 4/4 | ✅ |
 | Threads | 3/3 | ✅ |
 | Macros | 4/4 | ✅ |
-| Clippy | 0/3 | ⬜ |
+| Clippy | 3/3 | ✅ |
 | Conversions | 0/5 | ⬜ |
 | Quizzes | 3/3 | ✅ |
 
@@ -189,9 +189,9 @@ Currently working on: `clippy1`
 
 ### Clippy
 
-- [ ] [`clippy1`](exercises/22_clippy/clippy1.rs) ← current
-- [ ] [`clippy2`](exercises/22_clippy/clippy2.rs)
-- [ ] [`clippy3`](exercises/22_clippy/clippy3.rs)
+- [x] [`clippy1`](exercises/22_clippy/clippy1.rs)
+- [x] [`clippy2`](exercises/22_clippy/clippy2.rs)
+- [x] [`clippy3`](exercises/22_clippy/clippy3.rs)
 
 ### Conversions
 
@@ -199,7 +199,7 @@ Currently working on: `clippy1`
 - [ ] [`from_into`](exercises/23_conversions/from_into.rs)
 - [ ] [`from_str`](exercises/23_conversions/from_str.rs)
 - [ ] [`try_from_into`](exercises/23_conversions/try_from_into.rs)
-- [ ] [`using_as`](exercises/23_conversions/using_as.rs)
+- [ ] [`using_as`](exercises/23_conversions/using_as.rs) ← current
 
 ### Quizzes
 
